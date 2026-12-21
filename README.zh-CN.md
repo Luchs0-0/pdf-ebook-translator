@@ -229,7 +229,7 @@ python tools/build_pdf.py \
 
 ## 许可
 
-[MIT](LICENSE) © 2026 Luchs0-0
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 Luchs0-0
 
 ## 版权说明
 

@@ -252,7 +252,7 @@ re-translating anything.
 
 ## License
 
-[MIT](LICENSE) © 2026 Luchs0-0
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 Luchs0-0
 
 ## Legal note
 
